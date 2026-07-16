@@ -3,7 +3,7 @@
 An AI-powered Financial Advisor built using **Retrieval-Augmented Generation (RAG)** that provides intelligent financial guidance by answering user questions using trusted financial documents such as RBI reports, SEBI guidelines, NSE data, and uploaded finance PDFs.
 
 ---
-
+image
 ## 🚀 Features
 
 - 📄 Upload financial PDF documents
